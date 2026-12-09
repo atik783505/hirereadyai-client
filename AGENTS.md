@@ -40,3 +40,8 @@ Demo: user@demo.com/User123! · admin@demo.com/Admin123! (change before real use
 ## Changelog
 - v1.0 — 9 Dec 2026: first build. Auth, CV analysis, job match, mock interview
   (SSE streaming + fallback), dashboard, applications, admin, seed data.
+- v1.1 — 9 Dec 2026: deployed live on Vercel (client + server), seeded demo data,
+  DATABASE_URL without db name defaults to /hirereadyai, AI model defaults updated
+  (Groq openai/gpt-oss-120b, Gemini gemini-3.5-flash-lite).
+- v1.2 — 9 Dec 2026: landing page expanded — How it works, features detail,
+  Why HireReady, AI provider/fallback, FAQ, CTA and footer sections.
