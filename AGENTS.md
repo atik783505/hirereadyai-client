@@ -45,3 +45,5 @@ Demo: user@demo.com/User123! · admin@demo.com/Admin123! (change before real use
   (Groq openai/gpt-oss-120b, Gemini gemini-3.5-flash-lite).
 - v1.2 — 9 Dec 2026: landing page expanded — How it works, features detail,
   Why HireReady, AI provider/fallback, FAQ, CTA and footer sections.
+- v1.3 — 9 Dec 2026: landing/home page copy converted to English only
+  (Banglish sentences removed; supported-language feature names kept).
